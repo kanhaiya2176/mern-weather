@@ -1,0 +1,117 @@
+
+:root { 
+    --radius: 16px; --pad: 14px;
+    --gap: 14px;
+    --shadow: 0 6px 28px rgba(0,0,0,.07);
+}
+* { 
+    box-sizing: border-box;
+ }
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, Segoe UI,Roboto, Arial, sans-serif;
+    /* background: #0b1220; color: #eaf2ff; */
+    background: url(sea-with-boats-distance-cloudy-sky.jpg);
+    background-size: 100%;
+    background-position: 20% 50%;
+    background-attachment: fixed;
+    
+    
+}
+.container { 
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 100px; 
+    
+}
+.card {
+    background: #121b2e77;
+    border-radius: var(--radius);
+    padding: var(--pad);
+    box-shadow: var(--shadow);
+    border: 1px solid #1f2a44; 
+    color: azure;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+.row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap);
+}
+@media (min-width: 900px) {
+    .row-2 { grid-template-columns: 2fr 1fr; }
+}
+input, button {
+    border-radius: 12px;
+    border: 1px solid #263250;
+    background:#0f1726; color:#eaf2ff;
+    padding: 12px 14px; outline: none;
+}
+button {
+    cursor: pointer; 
+}
+.btn {
+    background:#2a67ff;
+    border: none; 
+}
+.btn.secondary {
+    background:#24304d; 
+}
+.badge {
+    display:inline-block;
+    padding:4px 10px;
+    border-radius:999px;
+    background:#ffffff67;
+    border:1px solid #ffffff;
+    font-size:12px;
+    backdrop-filter: blur(10px);
+}
+
+.grid-forecast {
+    display:grid;
+    gap:12px;
+    grid-template-columns: repeat(autofill, minmax(140px, 1fr));
+}
+.small{
+    opacity: .85;
+    font-size: 12px;
+}
+.flex{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.spread{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:8px;
+}
+
+.header {
+    display:flex;
+    gap:10px;
+    align-items:center;
+    justify-content:spacebetween;
+    margin-bottom:14px;
+}
+.title {
+    font-size: 22px;
+    font-weight: 700;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+hr {
+    border: none;
+    border-top: 1px solid #213158;
+    margin: 12px 0;
+}
+.empty{
+    opacity:.7;
+    text-align:center;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+}
+.icon {
+    font-size: 28px;
+}
